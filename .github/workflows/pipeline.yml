@@ -176,7 +176,7 @@ jobs:
         uses: aws-actions/amazon-ecr-login@v2
 
       - name: Download Terraform outputs artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: terraform-outputs
           path: ./tf-outputs
@@ -231,7 +231,7 @@ jobs:
           aws-region: ${{ secrets.AWS_REGION }}
 
       - name: Download Terraform outputs artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: terraform-outputs
           path: ./tf-outputs
@@ -286,7 +286,7 @@ jobs:
           cache-dependency-path: client/package-lock.json
 
       - name: Download Terraform outputs artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: terraform-outputs
           path: ./tf-outputs
